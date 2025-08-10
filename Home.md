@@ -37,10 +37,10 @@ The entire workspace is composed of several Git repositories, which are managed 
 For detailed information on the specific packages, please see the following pages:
 
 *   **`naoqi_driver2`**: Learn about the core bridge to the NAOqi OS, its topics, and services.
-    *   [**`naoqi_driver2` Documentation**](naoqi_driver2.md)
+    *   [[naoqi_driver2]]
 
 *   **`naoqi_utilities` Nodes**: Get the full API reference for all the high-level utility nodes that provide simplified control over the robot.
-    *   [**`naoqi_utilities` Nodes Documentation**](naoqi_utilities-nodes.md)
+    *   [[naoqi_utilities nodes]]
 
 ## Usage
 
