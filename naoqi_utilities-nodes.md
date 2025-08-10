@@ -1,6 +1,6 @@
 # `naoqi_utilities` Nodes
 
-The `naoqi_utilities` is a collection of ROS 2 nodes that expose the functionalities of a NAO or Pepper robot's NAOqi OS to the ROS ecosystem. Each node is responsible for a specific domain of the robot's capabilities, such as manipulation, navigation, or speech.
+The `naoqi_utilities` is a collection of ROS 2 nodes that expose the functionalities of a NAO or Pepper robot's NAOqi OS to the ROS2 ecosystem. Each node is responsible for a specific domain of the robot's capabilities, such as manipulation, navigation, or speech.
 
 These nodes are launched by the `naoqi_bringup2_sinfonIA` package, which provides a unified entry point for controlling the robot.
 
